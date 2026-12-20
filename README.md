@@ -1,7 +1,7 @@
 # SMB AI Security Toolkit
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Build Status](https://github.com/<your-github-username>/smb-ai-security-toolkit/actions/workflows/secrets-scan.yml/badge.svg)](https://github.com/<your-github-username>/smb-ai-security-toolkit/actions/workflows/secrets-scan.yml)
+[![Build Status](https://github.com/Teenamsh/smb-ai-security-toolkit/actions/workflows/secrets-scan.yml/badge.svg)](https://github.com/Teenamsh/smb-ai-security-toolkit/actions/workflows/secrets-scan.yml)
 [![Built for SMBs](https://img.shields.io/badge/Built%20for-SMBs-2ea44f.svg)](#the-problem)
 
 > **AI-powered security and governance tools that make small businesses secure without a full security team.**
@@ -24,10 +24,10 @@ Small and medium businesses (SMBs) face enterprise-grade threats with fraction-o
 
 | Name | What It Does | Who It Helps | Status | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **SMB Security Posture Agent** | Runs automated Microsoft 365 & Google Workspace configuration checks mapped against **CIS Controls v8 IG1** and explains fixes in plain English. | IT Generalists, MSPs, Operations Leads | Planned | [smb-security-posture-agent](https://github.com/<your-github-username>/smb-security-posture-agent) |
-| **Shadow AI Governance Agent** | Discovers AI tools in use across the business, scores data/compliance risk, and drafts a tailored AI Acceptable Use Policy aligned with **NIST AI RMF**. | Founders, Compliance Leads, HR/Legal | Planned | [shadow-ai-governance-agent](https://github.com/<your-github-username>/shadow-ai-governance-agent) |
-| **Security Questionnaire Autopilot** | Answers enterprise vendor security questionnaires using your approved company policies and control evidence—with verifiable inline citations. | Sales Engineers, Founders, RevOps | Planned | [security-questionnaire-autopilot](https://github.com/<your-github-username>/security-questionnaire-autopilot) |
-| **Phishing Triage Agent** | Analyzes forwarded suspicious emails (headers, authentication results, URLs, and social-engineering intent) and returns a clear, actionable verdict. | All Employees, IT Helpdesk | Planned | [phishing-triage-agent](https://github.com/<your-github-username>/phishing-triage-agent) |
+| **SMB Security Posture Agent** | Runs automated Microsoft 365 & Google Workspace configuration checks mapped against **CIS Controls v8 IG1** and explains fixes in plain English. | IT Generalists, MSPs, Operations Leads | Planned | [smb-security-posture-agent](https://github.com/Teenamsh/smb-security-posture-agent) |
+| **Shadow AI Governance Agent** | Discovers AI tools in use across the business, scores data/compliance risk, and drafts a tailored AI Acceptable Use Policy aligned with **NIST AI RMF**. | Founders, Compliance Leads, HR/Legal | Planned | [shadow-ai-governance-agent](https://github.com/Teenamsh/shadow-ai-governance-agent) |
+| **Security Questionnaire Autopilot** | Answers enterprise vendor security questionnaires using your approved company policies and control evidence—with verifiable inline citations. | Sales Engineers, Founders, RevOps | Planned | [security-questionnaire-autopilot](https://github.com/Teenamsh/security-questionnaire-autopilot) |
+| **Phishing Triage Agent** | Analyzes forwarded suspicious emails (headers, authentication results, URLs, and social-engineering intent) and returns a clear, actionable verdict. | All Employees, IT Helpdesk | Planned | [phishing-triage-agent](https://github.com/Teenamsh/phishing-triage-agent) |
 
 > See [docs/architecture.md](docs/architecture.md) for how these four standalone agents share normalized schemas and roll up into a single SMB dashboard.
 
@@ -82,7 +82,7 @@ Security tools cannot be the weakest link in a small business. Every agent in th
 
 `<Short 2–3 sentence bio highlighting your background in cybersecurity, cloud/AI governance, and why you built this toolkit for small businesses.>`
 
-- GitHub: [`@<your-github-username>`](https://github.com/<your-github-username>)
+- GitHub: [`@Teenamsh`](https://github.com/Teenamsh)
 - LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/<your-handle>)
 - Contact: `<your-email@example.com>`
 
